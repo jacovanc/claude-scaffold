@@ -15,7 +15,6 @@ coverage/
 .env
 .env.*
 !.env.example
-.claude/settings.local.json
 
 # OS
 .DS_Store
@@ -24,6 +23,7 @@ Thumbs.db
 # IDE
 .idea/
 # .vscode/
+.claude/settings.local.json
 
 # Logs
 *.log
